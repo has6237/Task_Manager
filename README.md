@@ -1,4 +1,4 @@
-This simple web app is made by Laravel PHP framework to explore the architecture of laravel using CRUD function.
+This simple task manager web app is made by Laravel PHP framework to explore the architecture of laravel using CRUD function.
 Laravel Breeze.
 Laravel Livewire.
 

@@ -1,0 +1,61 @@
+.bodyDiv {
+	margin-left: 10px;
+	margin-right: 10px;
+}
+.createForm {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	max-width: 650px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 20px;
+}
+
+.createForm label {
+	margin-bottom: 15px;
+	font-size: 20px;
+}
+.createForm textarea{
+	border: 2px solid black;
+}
+.createForm button {
+	margin-top: 15px;
+	max-width: 100px;
+	border: 2px solid black;
+}
+.createForm button:hover {
+	background-color: black;
+	color: white;
+}
+
+.taskCard {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 30px;
+	max-width: 650px;
+	border: 2px solid black;
+	padding: 10px;
+}
+.taskCard p {
+	color: grey;
+	font-size: 15px;
+}
+.taskCard h3 {
+	font-size: 20px;
+}
+.buttonGroup {
+	display: flex;
+	flex-direction: row;
+	column-gap: 10px;
+	margin-top: 15px;
+}
+.asDoneButton:hover {
+	color: blue;
+}
+.deleteButton:hover {
+	color: red;
+}

@@ -1,0 +1,29 @@
+.bodyDiv {
+	margin-left: 10px;
+	margin-right: 10px;
+}
+.taskCard {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin-left: auto;
+	margin-right: auto;
+	margin-top: 30px;
+	max-width: 650px;
+	border: 2px solid black;
+	padding: 10px;
+}
+.taskCard p {
+	color: grey;
+	font-size: 15px;
+}
+.taskCard h3 {
+	font-size: 20px;
+}
+.deleteButton {
+	max-width: 0px;
+}
+
+.deleteButton:hover {
+	color: red;
+}
